@@ -22,8 +22,8 @@ const CACHES = [SHELL, STATIC, PAGES, DATA];
 const OFFLINE_URL = "/offline.html";
 const SHELL_FILES = [
   OFFLINE_URL,
-  "/icons/icon-192.png",
-  "/icons/icon-512.png",
+  "/icons/icon-192-v2.png",
+  "/icons/icon-512-v2.png",
 ];
 
 // Rough caps so the caches don't grow forever. Oldest entries go first.
